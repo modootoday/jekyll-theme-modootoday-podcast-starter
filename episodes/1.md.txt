@@ -1,0 +1,5 @@
+---
+layout: twin
+twin_of: 1.md
+permalink: /episodes/1/index.md
+---

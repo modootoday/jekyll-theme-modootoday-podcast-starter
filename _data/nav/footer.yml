@@ -1,0 +1,8 @@
+# The site footer: link columns and a copyright line.
+columns:
+  - title: Listen
+    items:
+      - {title: Episodes, url: /episodes/}
+      - {title: Latest episode, url: /episodes/3/}
+      - {title: Subscribe, url: /subscribe/}
+copyright: © Example Radio
