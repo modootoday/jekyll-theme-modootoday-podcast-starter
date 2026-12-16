@@ -1,10 +1,10 @@
 ---
 title: Episodes
 description: Every episode of Example Radio, newest first, each with its number, its length and a page with the show notes and a transcript.
-layout: doc
+layout: hub
+cards:
+  - {title: "Episode 3: No framework", text: "21 minutes. Why a website can ship without a JavaScript framework.", url: /episodes/3/}
+  - {title: "Episode 2: Alt text", text: "18 minutes. Image descriptions that people who cannot see the image need.", url: /episodes/2/}
+  - {title: "Episode 1: Why small", text: "16 minutes. What a small website is and who it is for.", url: /episodes/1/}
 ---
-# Episodes
-
-1. [Episode 3: no framework](3/), 21 minutes
-2. [Episode 2: alt text](2/), 18 minutes
-3. [Episode 1: why small](1/), 16 minutes
+A new episode comes out every Friday morning.
