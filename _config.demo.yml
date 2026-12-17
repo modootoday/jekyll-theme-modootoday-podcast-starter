@@ -7,7 +7,7 @@ baseurl: /jekyll-theme-modootoday-podcast-starter
 modootoday:
   showcase:
     enabled: true
-    style: pill
+    style: bar
     starter: podcast
     docs_url: https://modootoday.github.io/jekyll-theme-modootoday/
     use_url: https://github.com/modootoday/jekyll-theme-modootoday-podcast-starter/generate
