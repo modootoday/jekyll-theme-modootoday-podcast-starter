@@ -8,5 +8,6 @@ image: /assets/images/headphones.webp
 links:
   - {label: Episodes, url: /episodes/}
   - {label: Latest episode, url: /episodes/3/}
+  - {label: RSS feed, url: /feed.xml}
   - {label: Email updates, url: "mailto:radio@example.com"}
 ---
