@@ -1,0 +1,11 @@
+---
+layout: podcast-feed
+title: Example Radio
+description: A neutral example podcast site for jekyll-theme-modootoday, with episode pages, show notes and a subscribe page.
+image: /assets/images/headphones.webp
+author: Example Radio
+owner: {name: Example Radio, email: radio@example.com}
+category: Technology
+explicit: false
+show_type: episodic
+---
