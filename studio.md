@@ -12,7 +12,7 @@ date: 2026-12-11
 ---
 Consistent sound keeps listeners comfortable across phones, headphones, and car speakers without touching the volume dial. This page documents the compact, repeatable signal chain behind every episode.
 
-![Example Radio studio signal chain showing microphone capture, loudness leveling, editing, and RSS publishing above an audio waveform](/assets/images/studio-signal.svg){: width="960" height="360"}
+![Example Radio studio signal chain showing microphone capture, loudness leveling, editing, and RSS publishing above an audio waveform](/assets/images/studio-signal.svg)
 
 ## Four-stage production workflow
 
