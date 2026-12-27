@@ -1,0 +1,6 @@
+---
+layout: tdmrep
+rules:
+  - location: /
+    tdm-reservation: 0
+---

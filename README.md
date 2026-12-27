@@ -1,6 +1,6 @@
 # Example Radio
 
-A neutral example podcast site for jekyll-theme-modootoday, with episode pages, show notes and a subscribe page.
+A short weekly podcast about building small, fast, accessible websites, with show notes, chapters and transcripts for every episode.
 
 A podcast starter for [jekyll-theme-modootoday](https://github.com/modootoday/jekyll-theme-modootoday) 2.12.0. Pages are plain GitHub Markdown; the theme's layouts, includes and CSS style them.
 
@@ -34,13 +34,13 @@ bundle exec jekyll serve
 | Feature | Setting |
 |---|---|
 | `preset` | `stage` |
-| `csp` | `default` |
-| `schema.strict` | `off` |
+| `csp` | `strict` |
+| `schema.strict` | `on` |
 | `search` | `builtin` |
 | `pwa` | `off` |
-| `print` | `off` |
+| `print` | `on` |
 | `feeds` | `auto` |
-| `.well-known` | `off` |
+| `.well-known` | `included` |
 | `languages` | `en` |
 
 ## 5-minute launch checklist

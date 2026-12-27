@@ -5,4 +5,10 @@ columns:
       - {title: Episodes, url: /episodes/}
       - {title: Latest episode, url: /episodes/3/}
       - {title: Subscribe, url: /subscribe/}
+  - title: Show
+    items:
+      - {title: About, url: /about/}
+      - {title: Studio & audio, url: /studio/}
+      - {title: RSS feed, url: /feed.xml}
+      - {title: JSON feed, url: /feed.json}
 copyright: © Example Radio

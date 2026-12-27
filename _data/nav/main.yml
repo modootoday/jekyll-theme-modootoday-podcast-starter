@@ -1,3 +1,5 @@
 - {title: Home, url: /}
 - {title: Episodes, url: /episodes/}
+- {title: About, url: /about/}
+- {title: Studio, url: /studio/}
 - {title: Subscribe, url: /subscribe/}
