@@ -1,5 +1,5 @@
 title: Example Radio
-description: A neutral example podcast site for jekyll-theme-modootoday, with episode pages, show notes and a subscribe page.
+description: A short weekly podcast about building small, fast, accessible websites, with show notes, chapters and transcripts for every episode.
 lang: en
 remote_theme: modootoday/jekyll-theme-modootoday@v2.12.0
 plugins: [jekyll-remote-theme, jekyll-sitemap]
@@ -7,12 +7,21 @@ markdown: kramdown
 sass: {silence_deprecations: [import, global-builtin]}  # Dart Sass (Jekyll 4); ignored by GitHub Pages
 kramdown: {input: GFM, syntax_highlighter: rouge}
 permalink: pretty
+include: [.well-known]
 exclude: [Gemfile, Gemfile.lock, README.md]
 modootoday:
   # The look on top of the theme: editorial, product, stage, studio or terminal. Remove the line for the base look.
   preset: stage
   # The browser icon: the theme's mark, or a path to your own icon. Without one, browsers ask for /favicon.ico.
   favicon: brand
+  csp: strict
+  schema: {strict: true}
+  og_image: {path: /assets/images/og.webp, alt: "Example Podcast — Conversations on web craft", width: 1200, height: 630}
+  search: {palette: true}
+  print: true
+  doc_reading_time: true
+  link_preview: true
+  page_actions: {open_in: [claude, chatgpt]}
 defaults:
   - {scope: {path: ""}, values: {layout: doc, pagination: false}}
   - {scope: {path: episodes}, values: {layout: episode}}
