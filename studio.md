@@ -16,10 +16,10 @@ Consistent sound keeps listeners comfortable across phones, headphones, and car 
 
 ## Four-stage production workflow
 
-1. **Capture (48 kHz / 24-bit WAV).** Record close to a cardioid dynamic microphone in a quiet room with soft furnishings. Apply a gentle `80 Hz` high-pass filter to reduce desk rumble without thinning vocal warmth.
-2. **Level and master (`-16 LUFS` stereo / `-19 LUFS` mono).** Normalize integrated loudness to match internet audio standards with a `-1.0 dBTP` true-peak ceiling so speech stays intelligible without clipping during lossy encoding.
-3. **Edit show notes, chapters, and transcript.** Cut long pauses, add chapter timestamps every three to five minutes, verify source links, and publish a clean transcript excerpt alongside the audio player.
-4. **Publish to open feeds.** Export the final audio asset, record its exact byte length in `audio_length`, and let Jekyll regenerate [feed.xml](/feed.xml), [feed.json](/feed.json), and the episode's Markdown twin automatically.
+1. **Capture (48 kHz / 24-bit WAV).** Record close to a dynamic mic in a quiet room with a gentle `80 Hz` high-pass filter.
+2. **Level and master (`-16 LUFS` stereo / `-19 LUFS` mono).** Normalize loudness with a `-1.0 dBTP` ceiling to prevent lossy clipping.
+3. **Add notes & chapters.** Trim pauses, add chapters every 3–5 minutes, verify links, and publish a clean transcript excerpt.
+4. **Publish to open feeds.** Record exact `audio_length` bytes so Jekyll regenerates [feed.xml](/feed.xml), [feed.json](/feed.json), and Markdown twins.
 
 ## Reference targets
 

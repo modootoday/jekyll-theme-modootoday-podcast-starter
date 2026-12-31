@@ -9,6 +9,11 @@ hero:
   actions:
     - {label: Listen to the latest, url: /episodes/3/}
     - {label: Subscribe, url: /subscribe/}
+  image:
+    path: /assets/images/hero.svg
+    alt: "Example Radio audio waveform player showing Episode 03 No framework with chapters and RSS feed"
+    width: 960
+    height: 540
 ---
 ## Recent episodes
 
